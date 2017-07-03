@@ -13,7 +13,7 @@ horizontalrule
 # CCIT Project Holic 프로그래밍
 
 ### 목차
-[ㅇㅇ](www.naver.com)1. 소개
+1. 
 2. 구현
 3. 계획
 
