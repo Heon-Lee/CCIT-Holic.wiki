@@ -19,4 +19,3 @@ horizontalrule
 
 ***
 ## 1. 소개
-
