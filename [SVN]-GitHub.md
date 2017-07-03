@@ -18,5 +18,14 @@
 
 <img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/1.bash.png?raw=true" width="202" height="322"></img>
 
+
+3.
+
+
+4.
+
+
+5.
+
 ***
 ## 3. 사용법
