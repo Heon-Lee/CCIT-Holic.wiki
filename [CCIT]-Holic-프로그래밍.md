@@ -23,10 +23,10 @@ horizontalrule
 * [역할](https://github.com/Heon-Lee/CCIT-Holic/wiki/%5BCCIT%5D-Holic-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D#%EC%97%AD%ED%95%A0)
 
 ### 프로젝트 소개
-  **[CCIT] Holic 프로젝트**는 
+  **[CCIT] Holic 프로젝트**는?
 
 ### 역할
-__해당 프로젝트에 프로그래머로 참여하고 있으며 맡은 부분은 **전투** 부분으로 전투 씬에서 사용할 애니메이션, 스킬, UI 등을 구현한다.
+해당 프로젝트에 프로그래머로 참여하고 있으며 맡은 부분은 **전투** 부분으로 전투 씬에서 사용할 애니메이션, 스킬, UI 등을 구현한다.
 
 
 ***
