@@ -21,7 +21,7 @@
 
 3. init을 하여 해당 폴더에서 .git 폴더를 생성한다
 
-<img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/1.bash.png?raw=true" width="202" height="322"></img>
+<img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/2.init.PNG?raw=true"></img>
 
 
 4.
