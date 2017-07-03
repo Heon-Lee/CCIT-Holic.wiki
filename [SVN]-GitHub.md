@@ -27,7 +27,7 @@
 4. GitHub의 주소를 입력한다
 
 
-<img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/address.png?raw=true"></img>
+<img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/3-1.address.png?raw=true"></img>
 <img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/3.remoteAdd.PNG?raw=true"></img>
 
 
