@@ -19,7 +19,7 @@ horizontalrule
 [테스트1]: https://github.com/Heon-Lee/CCIT-Holic/wiki/%5BCCIT%5D-Holic-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D
 [테스트2]: [테스트1(#1-%EC%86%8C%EA%B0%9C)]
 
-1. [소개][목차1]
+1. [소개][테스트2]
 2. [계획][목차2]
 3. [구현][목차3]
 
