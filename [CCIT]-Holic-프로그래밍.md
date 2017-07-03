@@ -23,7 +23,7 @@ horizontalrule
 * [역할](https://github.com/Heon-Lee/CCIT-Holic/wiki/%5BCCIT%5D-Holic-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D#%EC%97%AD%ED%95%A0)
 
 ### 프로젝트 소개
-
+** [CCIT] Holic 프로젝트 **는 
 
 ### 역할
 
