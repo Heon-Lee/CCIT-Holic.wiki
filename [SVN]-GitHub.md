@@ -15,7 +15,8 @@
 
 
 2. 폴더?(저장할 장소)에서 우클릭을 하여 **Git Bash Here**을 클릭한다.
-<img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/1.bash.png?raw=true" width="162" height="258"></img>
+
+<img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/1.bash.png?raw=true" width="202" height="322"></img>
 
 ***
 ## 3. 사용법
