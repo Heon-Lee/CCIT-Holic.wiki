@@ -9,7 +9,8 @@
 
 ***
 ## 2. Git-SVN
-
+1. Git 설치
+> https://git-scm.com/
 
 
 
