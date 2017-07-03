@@ -31,7 +31,11 @@
 <img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/3.remoteAdd.PNG?raw=true"></img>
 
 
-5.
+5. GitHub 저장소에 있는 자료를 받아온다
+
+
+<img src="https://github.com/Heon-Lee/CCIT-Holic/blob/master/4.export.PNG?raw=true"></img>
+
 
 ***
 ## 3. 사용법
